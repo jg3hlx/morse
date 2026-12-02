@@ -1,0 +1,28 @@
+# This is not a real Debian control file
+# It's project metadata for the shipper tool
+
+Package: morse-classic
+
+Description: A morse-code training program and QSO generator.
+ Morse Classic is a Morse-code training program for aspiring radio
+ hams. It can generate random tests or simulated QSOs resembling those
+ used in the ARRL test (a QSO generator is included). There are a
+ plethora of options to vary the training method. In one of the simpler
+ modes, this program will take text from standard input and render it
+ as Morse-code beeps.
+
+#XBS-Destinations: freshcode
+
+Homepage: http://www.catb.org/~esr/morse-classic
+
+XBS-HTML-Target: index.html
+
+XBS-Repository-URL: https://gitlab.com/esr/morse-classic
+
+XBS-OpenHub-URL: https://www.openhub.net/p/morse-classic
+
+XBS-Logo: morse-logo.png
+
+#XBS-Project-Tags: morse code, education
+
+XBS-VC-Tag-Template: %(version)s
