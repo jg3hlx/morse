@@ -1,3 +1,5 @@
+Modify “http://deb.debian.org/debian/pool/main/m/morse/morse_2.6.orig.tar.gz”  to run on Pi-star
+
 This is Morse Classic, a generic morse-code practice utility for Unix systems.
 You'll invoke it as "morse"; the full name is to distinguish it from Alan
 Cox's "morse" program.
